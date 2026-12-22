@@ -1,0 +1,9 @@
+.cache/
+node_modules/
+dist/
+playwright-report/
+test-results/
+.git/
+.agents/
+.codex/
+.aws/
